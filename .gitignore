@@ -1,0 +1,25 @@
+# 操作系统缓存
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.swp
+*.bak
+~$*
+
+# 设计软件源文件（如需交付请单独存档）
+*.psd
+*.psb
+*.ai
+*.idml
+*.tif
+
+# 压缩与导出包
+*.zip
+*.rar
+*.7z
+
+# 工具配置缓存
+.idea/
+.vscode/
