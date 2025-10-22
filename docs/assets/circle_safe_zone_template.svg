@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="3000" height="3000" viewBox="0 0 3000 3000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style type="text/css"><![CDATA[
+      .bg { fill: #0d1318; fill-opacity: 0.65; }
+      .outer-circle { fill: none; stroke: #f5c678; stroke-width: 6; stroke-dasharray: 24 16; }
+      .safe-circle { fill: none; stroke: #90a3aa; stroke-width: 6; stroke-dasharray: 12 12; }
+      .grid-line { stroke: rgba(255,255,255,0.1); stroke-width: 2; }
+      .label { font-family: 'Noto Sans', 'Source Han Sans', sans-serif; font-size: 72px; fill: #ffc98a; }
+      .annotation { font-family: 'Noto Sans', 'Source Han Sans', sans-serif; font-size: 48px; fill: #ffffff; fill-opacity: 0.6; }
+    ]]></style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="3000" height="3000" />
+  <!-- Center guidelines -->
+  <line class="grid-line" x1="1500" y1="0" x2="1500" y2="3000" />
+  <line class="grid-line" x1="0" y1="1500" x2="3000" y2="1500" />
+  <!-- Outer circle (canvas boundary) -->
+  <circle class="outer-circle" cx="1500" cy="1500" r="1500" />
+  <!-- Safe zone (95% of diameter => radius 1425) -->
+  <circle class="safe-circle" cx="1500" cy="1500" r="1425" />
+  <!-- Text labels -->
+  <text class="label" x="1500" y="220" text-anchor="middle">《迷惘》封面圆裁切安全区</text>
+  <text class="annotation" x="1500" y="2800" text-anchor="middle">外圈：成品裁切极限 (3000 px)｜内圈：安全区半径 1425 px (95%)</text>
+</svg>

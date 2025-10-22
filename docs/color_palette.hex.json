@@ -1,0 +1,13 @@
+{
+  "palette": [
+    {"name": "Graphite Tide", "hex": "#1E2E3A", "role": "background_deep"},
+    {"name": "Mist Cyan", "hex": "#3F5F68", "role": "background_glow"},
+    {"name": "Ruin Umber", "hex": "#4A3A31", "role": "structure"},
+    {"name": "Cloud Veil", "hex": "#90A3AA", "role": "atmosphere"},
+    {"name": "Seafoam Halo", "hex": "#6E8A85", "role": "reflection"},
+    {"name": "Ember Core", "hex": "#F5C678", "role": "primary_focus"},
+    {"name": "Golden Bloom", "hex": "#FFC98A", "role": "highlight"},
+    {"name": "Sprout Crack", "hex": "#B8D982", "role": "sprout_accent"}
+  ],
+  "note": "All HEX values are defined in sRGB color space."
+}
